@@ -2,7 +2,6 @@
 /Users/el-sidani/Desktop/EnkelKalkylator/obj/Debug/net9.0/EnkelKalkylator.AssemblyInfoInputs.cache
 /Users/el-sidani/Desktop/EnkelKalkylator/obj/Debug/net9.0/EnkelKalkylator.AssemblyInfo.cs
 /Users/el-sidani/Desktop/EnkelKalkylator/obj/Debug/net9.0/EnkelKalkylator.csproj.CoreCompileInputs.cache
-/Users/el-sidani/Desktop/EnkelKalkylator/obj/Debug/net9.0/EnkelKalkylator.sourcelink.json
 /Users/el-sidani/Desktop/EnkelKalkylator/bin/Debug/net9.0/EnkelKalkylator
 /Users/el-sidani/Desktop/EnkelKalkylator/bin/Debug/net9.0/EnkelKalkylator.deps.json
 /Users/el-sidani/Desktop/EnkelKalkylator/bin/Debug/net9.0/EnkelKalkylator.runtimeconfig.json

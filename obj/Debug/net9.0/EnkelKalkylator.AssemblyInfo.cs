@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EnkelKalkylator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ea7c177d36512aa1e00c7cd0b9092b70eeb03b4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2f27823a6050453c102f7199882dcb6985b58afb")]
 [assembly: System.Reflection.AssemblyProductAttribute("EnkelKalkylator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EnkelKalkylator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
